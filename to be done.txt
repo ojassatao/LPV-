@@ -1,0 +1,8 @@
+%%writefile main.cpp
+
+
+
+
+%%shell
+g++ main.cpp -fopenmp -o main
+./main
